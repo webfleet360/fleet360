@@ -1,0 +1,18 @@
+<!-- Dentro de tu index.html -->
+<form id="loginForm" onsubmit="handleLoginSubmit(event)" class="space-y-5">
+    <!-- Input de Email -->
+    <input type="email" id="email" required placeholder="ejemplo@fleet360.com" class="...">
+    
+    <!-- Input de Contraseña -->
+    <input type="password" id="password" required placeholder="••••••••" class="...">
+    
+    <!-- Botón de Envío con Loader Adaptativo -->
+    <button type="submit" id="btnSubmit" class="...">
+        <span id="btnText">Iniciar Sesión</span>
+        <div id="btnLoader" class="hidden w-5 h-5 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
+    </button>
+</form>
+
+<!-- Scripts al final del body en este orden estricto -->
+<script src="js/config.js"></script>
+<script src="js/auth.js"></script>
